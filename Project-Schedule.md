@@ -5,3 +5,5 @@
 3/27 ~ : Application Implementation(To be fixed specific schedule)
 
 3/30: Idea presentation in class
+
+4/26 : Term-Project Intermediate Presentation on Progress
